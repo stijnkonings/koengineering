@@ -35,7 +35,6 @@ nav a:hover { text-decoration: underline; }
 
 .hero { background: radial-gradient(ellipse at 82% 24%, #c9eeec, transparent 65%), #edf6fa; color: var(--dark); }
 .hero-inner { display: grid; grid-template-columns: 1.2fr .8fr; align-items: center; gap: clamp(2rem, 8vw, 8rem); padding-block: clamp(2.75rem, 7vw, 6rem); }
-.eyebrow { color: var(--accent); font-size: .95rem; font-weight: 750; }
 h1 { font-size: clamp(3rem, 7vw, 6.25rem); font-weight: 850; letter-spacing: -.065em; line-height: .98; margin-block: .85rem 1.35rem; }
 h1 span { color: var(--accent); display: block; }
 .intro { color: var(--muted); max-width: 33rem; font-size: clamp(1.03rem, 2vw, 1.19rem); }
@@ -46,8 +45,8 @@ h1 span { color: var(--accent); display: block; }
 .button:hover { background: #005753; }
 .button-outline { background: transparent; color: var(--dark); border-color: #8aafb8; }
 .button-outline:hover { background: #d9eeef; }
-.logo-panel { padding: clamp(.9rem, 2.3vw, 1.65rem); border: 1px solid #c6dce2; border-radius: .55rem; background: #ffffff; box-shadow: 0 1rem 2.75rem #1337511c; }
-.logo-panel img { display: block; width: 100%; height: auto; border-radius: .22rem; }
+.logo-panel { min-width: 0; }
+.logo-panel img { display: block; width: 100%; height: auto; }
 
 .services { padding-block: clamp(2.6rem, 6vw, 4.6rem); }
 h2 { font-size: clamp(1.85rem, 4vw, 3rem); letter-spacing: -.045em; }
